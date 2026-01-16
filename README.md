@@ -170,6 +170,15 @@ mvn spring-boot:run
 
 ## 📸 Screenshots
 
+### one -> Using Swagger UI  - OpenApi Docs
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/30409e87-ae3a-4262-bcda-ad33f6ce1949" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/32c24f22-c525-43cb-9cb7-4692888634e4" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/d6746755-0581-4444-8bf9-807ab3b12402" />
+
+
+
+
+
 ### 🔐 1. Login
 <img width="1375" alt="Login API" src="https://github.com/user-attachments/assets/a2355ea0-63f7-43bc-aa93-eb90703d5060" />
 
